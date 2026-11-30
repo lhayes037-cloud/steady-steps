@@ -68,18 +68,27 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 <div class="wrap">
   <header>
     <div class="eye">Week plan</div>
-    <h1>This week's dinners</h1>
+    <h1 id="wk-title">This week's dinners</h1>
     <div class="meta">Tap a dinner for the ingredients and steps.</div>
   </header>
+  <div class="tabs" id="wtabs"></div>
   <section><div id="days"></div></section>
 </div>
+<script src="week.js"></script>
 <script>
-fetch("recipes.json").then(function(r){return r.json();}).then(function(d){
+var D=null,W=0,NOW=0;
+function show(){
   var keys=["sun","mon","tue","wed","thu","fri","sat"],today=keys[new Date().getDay()];
-  document.getElementById("days").innerHTML=d.days.map(function(x){
-    return '<a class="day'+(x.key===today?' today':'')+'" href="index.html?d='+x.key+'"><div class="d">'+x.day+(x.key===today?' &middot; tonight':'')+'</div><div class="t">'+x.title+'</div><div class="m">About '+x.time+' &middot; '+x.cal+' calories per serving</div></a>';
+  SS.tabs(document.getElementById("wtabs"),D.weeks.length,W,NOW);
+  document.getElementById("wk-title").textContent=(W===NOW?"This week's dinners":"Week "+(W+1)+" dinners");
+  document.getElementById("days").innerHTML=D.weeks[W].days.map(function(x){
+    var t=(W===NOW&&x.key===today);
+    return '<a class="day'+(t?' today':'')+'" href="index.html?d='+x.key+'&w='+(W+1)+'"><div class="d">'+x.day+(t?' &middot; tonight':'')+'</div><div class="t">'+x.title+'</div><div class="m">About '+x.time+' &middot; '+x.cal+' calories per serving</div></a>';
   }).join("");
-});
+  SS.nav(W);
+}
+document.addEventListener("click",function(e){var b=e.target.closest("button[data-w]");if(!b)return;W=parseInt(b.getAttribute("data-w"),10);show();});
+fetch("recipes.json").then(function(r){return r.json();}).then(function(d){D=d;NOW=SS.current(d.anchor);W=SS.pick(d);show();});
 </script>
 <nav class="pg"><a id="pv" href="grocery.html">&#8249; Grocery</a><b>Week plan</b><a id="nx" href="index.html?d={TODAY}">Recipe &#8250;</a></nav>
 <script>(function(){var K=["sun","mon","tue","wed","thu","fri","sat"],t=K[new Date().getDay()];Array.prototype.forEach.call(document.querySelectorAll('.pg a'),function(a){a.href=a.getAttribute('href').replace('{TODAY}',t);});})();</script>

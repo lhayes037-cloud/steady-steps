@@ -66,23 +66,25 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
     <div class="meta" id="store"></div>
   </header>
   <div class="serv"><span>Servings</span><div class="step"><button id="minus" aria-label="Fewer servings">&minus;</button><b id="sv">1</b><button class="plus" id="plus" aria-label="More servings">+</button></div></div>
+  <div class="tabs" id="wtabs"></div>
   <section><div class="meta" style="color:#5C5648;margin:0 0 10px">Everything is listed the way it is sold, so you buy whole packs and whole veggies. The recipe pages tell you how much you use from them. Prices checked on Walmart.com on Nov 20, 2026, they can change by store and day. Fresh items scale with servings, pantry items stay the same. Tap to check off.</div><div id="shop"></div></section>
 </div>
+<script src="week.js"></script>
 <script>
 (function(){
-  var data=null,n=1;
+  var data=null,n=1,W=0,NOW=0;
   function q(id){return document.getElementById(id);}
   function load(k,v){try{return JSON.parse(localStorage.getItem(k)||"null")||v;}catch(e){return v;}}
   function store(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
   var checked=load("checked",{});
   function renderShop(){
-    if(!data.shop)return;
+    if(!data||!data.weeks)return;
     var tot=0,pan=0,h="";
-    data.shop.forEach(function(sec){
+    data.weeks[W].shop.forEach(function(sec){
       var pantry=sec.section.indexOf("Pantry")===0;
       h+='<div class="cat">'+sec.section+'</div>';
       sec.items.forEach(function(i){
-        var mult=pantry?1:n,price=i.p*mult;tot+=price;if(pantry)pan+=price;
+        var mult=(pantry?1:n)*(i.q||1),price=i.p*mult;tot+=price;if(pantry)pan+=price;
         var id="s:"+i.n;h+='<button class="row '+(checked[id]?"done":"")+'" data-id="'+id+'"><span class="box">'+(checked[id]?"\u2713":"")+'</span><span class="t" style="flex:1">'+(mult>1?mult+" x ":"")+i.n+'</span><b>$'+price.toFixed(2)+'</b></button>';
       });
     });
@@ -90,16 +92,17 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
     h+='<div class="row" style="cursor:default"><span class="t" style="flex:1">About total after that (pantry already stocked)</span><b>$'+Math.round(tot-pan)+'</b></div>';
     q("shop").innerHTML=h;
   }
-  function render(){store("servings",n);q("sv").textContent=n;renderShop();}
+  function render(){store("servings",n);q("sv").textContent=n;SS.tabs(q("wtabs"),data.weeks.length,W,NOW);renderShop();SS.nav(W);}
   document.addEventListener("click",function(e){
     var t=e.target.closest("button");if(!t)return;
+    if(t.getAttribute("data-w")!==null&&t.getAttribute("data-w")!==undefined&&t.hasAttribute("data-w")){W=parseInt(t.getAttribute("data-w"),10);render();return;}
     if(t.id==="plus"){n=Math.min(8,n+1);render();return;}
     if(t.id==="minus"){n=Math.max(1,n-1);render();return;}
     var id=t.getAttribute("data-id");
     if(id){checked[id]=!checked[id];store("checked",checked);render();}
   });
   fetch("recipes.json").then(function(r){return r.json();}).then(function(j){
-    data=j;if(j.store){q("store").textContent="Shop at "+j.store;}
+    data=j;NOW=SS.current(j.anchor);W=SS.pick(j);if(j.store){q("store").textContent="Shop at "+j.store;}
     n=load("servings",1);render();
   }).catch(function(){q("store").textContent="Could not load the list. Try again.";});
 })();

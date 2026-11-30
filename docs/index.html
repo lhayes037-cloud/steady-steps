@@ -71,9 +71,10 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <section><h2>Steps</h2><ol id="steps"></ol></section>
   <div class="note">The amounts change with the servings number. Tap an ingredient to check it off.</div>
 </div>
+<script src="week.js"></script>
 <script>
 (function(){
-  var data=null,cur="mon",n=1;
+  var data=null,cur="mon",n=1,W=0;
   var KEYS=["sun","mon","tue","wed","thu","fri","sat"];
   function q(id){return document.getElementById(id);}
   function fmt(v){var r=Math.round(v*100)/100;return String(r);}
@@ -84,7 +85,7 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   function day(){return data.days.filter(function(d){return d.key===cur;})[0];}
   function render(){
     var d=day();
-    q("eye").textContent=d.day+" dinner";
+    q("eye").textContent=d.day+" dinner \u00b7 Week "+(W+1);
     q("title").textContent=d.title;
     q("meta").textContent="About "+d.time+" · "+d.cal+" calories per serving";
     q("sv").textContent=n;
@@ -105,13 +106,13 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
     if(id){checked[id]=!checked[id];store("checked",checked);render();}
   });
   fetch("recipes.json").then(function(r){return r.json();}).then(function(j){
-    data=j;
+    data=j;W=SS.pick(j);data.days=j.weeks[W].days;
 
     var p=new URLSearchParams(location.search).get("d");
     cur=KEYS.indexOf(p)>=0?p:KEYS[new Date().getDay()];
     n=load("servings",1);
     var oldRender=render;render=function(){store("servings",n);oldRender();};
-    render();
+    render();SS.nav(W);
   }).catch(function(){q("title").textContent="Could not load the recipes. Try again.";});
 })();
 </script>

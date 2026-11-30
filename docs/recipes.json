@@ -1,503 +1,2128 @@
 {
- "days": [
-  {
-   "key": "mon",
-   "day": "Monday",
-   "title": "Lemon Garlic Chicken with Roasted Broccoli and Rice",
-   "time": "30 min",
-   "cal": 430,
-   "ingredients": [
-    {
-     "n": "chicken breast",
-     "a": 6,
-     "u": "oz",
-     "c": "Meat"
-    },
-    {
-     "n": "broccoli florets",
-     "a": 1.5,
-     "u": "cups",
-     "c": "Produce"
-    },
-    {
-     "n": "cooked rice",
-     "a": 0.5,
-     "u": "cup",
-     "c": "Pantry"
-    },
-    {
-     "n": "lemon",
-     "a": 0.5,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "garlic clove",
-     "a": 1,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "olive oil",
-     "a": 1,
-     "u": "tsp",
-     "c": "Pantry"
-    }
-   ],
-   "steps": [
-    "Heat the oven to 425. Start the rice.",
-    "Toss the chicken with lemon juice, minced garlic, half the oil, salt and pepper. Put it on a sheet pan.",
-    "Toss the broccoli with the rest of the oil and a pinch of salt. Put it on the same pan.",
-    "Bake 20 to 22 minutes, until the chicken reaches 165. Serve over the rice."
-   ]
-  },
-  {
-   "key": "tue",
-   "day": "Tuesday",
-   "title": "Turkey Taco Lettuce Bowls",
-   "time": "25 min",
-   "cal": 400,
-   "ingredients": [
-    {
-     "n": "lean ground turkey",
-     "a": 5,
-     "u": "oz",
-     "c": "Meat"
-    },
-    {
-     "n": "romaine, chopped",
-     "a": 2,
-     "u": "cups",
-     "c": "Produce"
-    },
-    {
-     "n": "tomato, diced",
-     "a": 0.5,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "black beans, drained",
-     "a": 0.25,
-     "u": "cup",
-     "c": "Pantry"
-    },
-    {
-     "n": "taco seasoning",
-     "a": 1,
-     "u": "tsp",
-     "c": "Pantry"
-    },
-    {
-     "n": "plain Greek yogurt",
-     "a": 2,
-     "u": "tbsp",
-     "c": "Dairy"
-    },
-    {
-     "n": "salsa",
-     "a": 2,
-     "u": "tbsp",
-     "c": "Pantry"
-    }
-   ],
-   "steps": [
-    "Brown the turkey in a dry pan, 6 to 8 minutes.",
-    "Stir in the taco seasoning, beans and a splash of water. Cook 3 minutes.",
-    "Fill a bowl with the lettuce and tomato. Spoon the turkey on top.",
-    "Finish with the yogurt and salsa."
-   ]
-  },
-  {
-   "key": "wed",
-   "day": "Wednesday",
-   "title": "Baked Salmon with Green Beans and Sweet Potato",
-   "time": "35 min",
-   "cal": 470,
-   "ingredients": [
-    {
-     "n": "salmon fillet",
-     "a": 5,
-     "u": "oz",
-     "c": "Meat"
-    },
-    {
-     "n": "green beans",
-     "a": 1.5,
-     "u": "cups",
-     "c": "Produce"
-    },
-    {
-     "n": "sweet potato, small",
-     "a": 1,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "lemon",
-     "a": 0.25,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "olive oil",
-     "a": 1,
-     "u": "tsp",
-     "c": "Pantry"
-    }
-   ],
-   "steps": [
-    "Heat the oven to 400. Cube the sweet potato and roast it with half the oil for 15 minutes.",
-    "Add the green beans to the pan with the rest of the oil and salt. Nestle in the salmon.",
-    "Roast 12 to 14 minutes, until the salmon flakes.",
-    "Squeeze the lemon over everything."
-   ]
-  },
-  {
-   "key": "thu",
-   "day": "Thursday",
-   "title": "Chicken and Veggie Stir Fry over Rice",
-   "time": "25 min",
-   "cal": 440,
-   "ingredients": [
-    {
-     "n": "chicken breast, sliced",
-     "a": 5,
-     "u": "oz",
-     "c": "Meat"
-    },
-    {
-     "n": "stir fry vegetables",
-     "a": 2,
-     "u": "cups",
-     "c": "Produce"
-    },
-    {
-     "n": "cooked rice",
-     "a": 0.5,
-     "u": "cup",
-     "c": "Pantry"
-    },
-    {
-     "n": "low sodium soy sauce",
-     "a": 1,
-     "u": "tbsp",
-     "c": "Pantry"
-    },
-    {
-     "n": "garlic clove",
-     "a": 1,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "sesame oil",
-     "a": 1,
-     "u": "tsp",
-     "c": "Pantry"
-    }
-   ],
-   "steps": [
-    "Heat the oil in a large pan on high. Cook the chicken 5 to 6 minutes until done, then set aside.",
-    "Cook the vegetables and garlic 4 minutes.",
-    "Return the chicken, add the soy sauce and toss 1 minute.",
-    "Serve over the rice."
-   ]
-  },
-  {
-   "key": "fri",
-   "day": "Friday",
-   "title": "Shrimp and Veggie Skillet with Quinoa",
-   "time": "25 min",
-   "cal": 420,
-   "ingredients": [
-    {
-     "n": "shrimp, peeled",
-     "a": 6,
-     "u": "oz",
-     "c": "Meat"
-    },
-    {
-     "n": "zucchini, sliced",
-     "a": 1,
-     "u": "cup",
-     "c": "Produce"
-    },
-    {
-     "n": "bell pepper, sliced",
-     "a": 0.5,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "cooked quinoa",
-     "a": 0.5,
-     "u": "cup",
-     "c": "Pantry"
-    },
-    {
-     "n": "garlic clove",
-     "a": 1,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "olive oil",
-     "a": 1,
-     "u": "tsp",
-     "c": "Pantry"
-    },
-    {
-     "n": "paprika",
-     "a": 0.5,
-     "u": "tsp",
-     "c": "Pantry"
-    }
-   ],
-   "steps": [
-    "Heat the oil in a skillet. Cook the zucchini and pepper 5 minutes.",
-    "Add the garlic, paprika and shrimp. Cook 3 to 4 minutes until pink.",
-    "Serve over the quinoa."
-   ]
-  },
-  {
-   "key": "sat",
-   "day": "Saturday",
-   "title": "Turkey and Bean Chili",
-   "time": "40 min",
-   "cal": 410,
-   "ingredients": [
-    {
-     "n": "lean ground turkey",
-     "a": 4,
-     "u": "oz",
-     "c": "Meat"
-    },
-    {
-     "n": "kidney beans, drained",
-     "a": 0.5,
-     "u": "cup",
-     "c": "Pantry"
-    },
-    {
-     "n": "crushed tomatoes",
-     "a": 0.75,
-     "u": "cup",
-     "c": "Pantry"
-    },
-    {
-     "n": "onion, diced",
-     "a": 0.25,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "chili powder",
-     "a": 1,
-     "u": "tsp",
-     "c": "Pantry"
-    },
-    {
-     "n": "chicken broth",
-     "a": 0.25,
-     "u": "cup",
-     "c": "Pantry"
-    }
-   ],
-   "steps": [
-    "Brown the turkey with the onion, 7 to 8 minutes.",
-    "Add the chili powder, beans, tomatoes and broth.",
-    "Simmer 25 minutes, stirring now and then. Salt to taste."
-   ]
-  },
-  {
-   "key": "sun",
-   "day": "Sunday",
-   "title": "Sheet Pan Chicken Sausage and Veggies",
-   "time": "30 min",
-   "cal": 440,
-   "ingredients": [
-    {
-     "n": "chicken sausage",
-     "a": 1,
-     "u": "link",
-     "c": "Meat"
-    },
-    {
-     "n": "baby potatoes, halved",
-     "a": 4,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "bell pepper, chunked",
-     "a": 0.5,
-     "u": "",
-     "c": "Produce"
-    },
-    {
-     "n": "zucchini, chunked",
-     "a": 0.5,
-     "u": "cup",
-     "c": "Produce"
-    },
-    {
-     "n": "olive oil",
-     "a": 1,
-     "u": "tsp",
-     "c": "Pantry"
-    }
-   ],
-   "steps": [
-    "Heat the oven to 425.",
-    "Toss the potatoes, pepper and zucchini with the oil and salt. Roast 15 minutes.",
-    "Add the sliced sausage to the pan and roast 12 minutes more."
-   ]
-  }
- ],
  "store": "Walmart",
- "shop": [
+ "anchor": "2026-11-30",
+ "weeks": [
   {
-   "section": "Meat and fish",
-   "items": [
+   "name": "Week 1",
+   "days": [
     {
-     "n": "Perdue fresh boneless skinless chicken breast, 0.7 to 2.9 lb tray",
-     "p": 7.74
+     "key": "mon",
+     "day": "Monday",
+     "title": "Lemon Garlic Chicken with Roasted Broccoli and Rice",
+     "time": "30 min",
+     "cal": 430,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 6,
+       "u": "oz",
+       "c": "Meat"
+      },
+      {
+       "n": "broccoli florets",
+       "a": 1.5,
+       "u": "cups",
+       "c": "Produce"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry"
+      },
+      {
+       "n": "lemon",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 425. Start the rice.",
+      "Toss the chicken with lemon juice, minced garlic, half the oil, salt and pepper. Put it on a sheet pan.",
+      "Toss the broccoli with the rest of the oil and a pinch of salt. Put it on the same pan.",
+      "Bake 20 to 22 minutes, until the chicken reaches 165. Serve over the rice."
+     ]
     },
     {
-     "n": "Marketside fresh ground turkey 93/7, 1 lb tray",
-     "p": 5.27
+     "key": "tue",
+     "day": "Tuesday",
+     "title": "Turkey Taco Lettuce Bowls",
+     "time": "25 min",
+     "cal": 400,
+     "ingredients": [
+      {
+       "n": "lean ground turkey",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat"
+      },
+      {
+       "n": "romaine, chopped",
+       "a": 2,
+       "u": "cups",
+       "c": "Produce"
+      },
+      {
+       "n": "tomato, diced",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "black beans, drained",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry"
+      },
+      {
+       "n": "taco seasoning",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry"
+      },
+      {
+       "n": "plain Greek yogurt",
+       "a": 2,
+       "u": "tbsp",
+       "c": "Dairy"
+      },
+      {
+       "n": "salsa",
+       "a": 2,
+       "u": "tbsp",
+       "c": "Pantry"
+      }
+     ],
+     "steps": [
+      "Brown the turkey in a dry pan, 6 to 8 minutes.",
+      "Stir in the taco seasoning, beans and a splash of water. Cook 3 minutes.",
+      "Fill a bowl with the lettuce and tomato. Spoon the turkey on top.",
+      "Finish with the yogurt and salsa."
+     ]
     },
     {
-     "n": "Marketside Atlantic salmon fillets, skin-on, 0.7 to 1.25 lb",
-     "p": 8.3
+     "key": "wed",
+     "day": "Wednesday",
+     "title": "Baked Salmon with Green Beans and Sweet Potato",
+     "time": "35 min",
+     "cal": 470,
+     "ingredients": [
+      {
+       "n": "salmon fillet",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat"
+      },
+      {
+       "n": "green beans",
+       "a": 1.5,
+       "u": "cups",
+       "c": "Produce"
+      },
+      {
+       "n": "sweet potato, small",
+       "a": 1,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "lemon",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 400. Cube the sweet potato and roast it with half the oil for 15 minutes.",
+      "Add the green beans to the pan with the rest of the oil and salt. Nestle in the salmon.",
+      "Roast 12 to 14 minutes, until the salmon flakes.",
+      "Squeeze the lemon over everything."
+     ]
     },
     {
-     "n": "Great Value frozen raw peeled shrimp, 12 oz bag",
-     "p": 6.76
+     "key": "thu",
+     "day": "Thursday",
+     "title": "Chicken and Veggie Stir Fry over Rice",
+     "time": "25 min",
+     "cal": 440,
+     "ingredients": [
+      {
+       "n": "chicken breast, sliced",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat"
+      },
+      {
+       "n": "stir fry vegetables",
+       "a": 2,
+       "u": "cups",
+       "c": "Produce"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry"
+      },
+      {
+       "n": "low sodium soy sauce",
+       "a": 1,
+       "u": "tbsp",
+       "c": "Pantry"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "sesame oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry"
+      }
+     ],
+     "steps": [
+      "Heat the oil in a large pan on high. Cook the chicken 5 to 6 minutes until done, then set aside.",
+      "Cook the vegetables and garlic 4 minutes.",
+      "Return the chicken, add the soy sauce and toss 1 minute.",
+      "Serve over the rice."
+     ]
     },
     {
-     "n": "Al Fresco sweet apple chicken sausage, 11 oz, 4 count",
-     "p": 5.34
+     "key": "fri",
+     "day": "Friday",
+     "title": "Shrimp and Veggie Skillet with Quinoa",
+     "time": "25 min",
+     "cal": 420,
+     "ingredients": [
+      {
+       "n": "shrimp, peeled",
+       "a": 6,
+       "u": "oz",
+       "c": "Meat"
+      },
+      {
+       "n": "zucchini, sliced",
+       "a": 1,
+       "u": "cup",
+       "c": "Produce"
+      },
+      {
+       "n": "bell pepper, sliced",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "cooked quinoa",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry"
+      },
+      {
+       "n": "paprika",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry"
+      }
+     ],
+     "steps": [
+      "Heat the oil in a skillet. Cook the zucchini and pepper 5 minutes.",
+      "Add the garlic, paprika and shrimp. Cook 3 to 4 minutes until pink.",
+      "Serve over the quinoa."
+     ]
+    },
+    {
+     "key": "sat",
+     "day": "Saturday",
+     "title": "Turkey and Bean Chili",
+     "time": "40 min",
+     "cal": 410,
+     "ingredients": [
+      {
+       "n": "lean ground turkey",
+       "a": 4,
+       "u": "oz",
+       "c": "Meat"
+      },
+      {
+       "n": "kidney beans, drained",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry"
+      },
+      {
+       "n": "crushed tomatoes",
+       "a": 0.75,
+       "u": "cup",
+       "c": "Pantry"
+      },
+      {
+       "n": "onion, diced",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "chili powder",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry"
+      },
+      {
+       "n": "chicken broth",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry"
+      }
+     ],
+     "steps": [
+      "Brown the turkey with the onion, 7 to 8 minutes.",
+      "Add the chili powder, beans, tomatoes and broth.",
+      "Simmer 25 minutes, stirring now and then. Salt to taste."
+     ]
+    },
+    {
+     "key": "sun",
+     "day": "Sunday",
+     "title": "Sheet Pan Chicken Sausage and Veggies",
+     "time": "30 min",
+     "cal": 440,
+     "ingredients": [
+      {
+       "n": "chicken sausage",
+       "a": 1,
+       "u": "link",
+       "c": "Meat"
+      },
+      {
+       "n": "baby potatoes, halved",
+       "a": 4,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "bell pepper, chunked",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce"
+      },
+      {
+       "n": "zucchini, chunked",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Produce"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 425.",
+      "Toss the potatoes, pepper and zucchini with the oil and salt. Roast 15 minutes.",
+      "Add the sliced sausage to the pan and roast 12 minutes more."
+     ]
+    }
+   ],
+   "shop": [
+    {
+     "section": "Meat and fish",
+     "items": [
+      {
+       "n": "Perdue fresh boneless skinless chicken breast, 0.7 to 2.9 lb tray",
+       "p": 7.74
+      },
+      {
+       "n": "Marketside fresh ground turkey 93/7, 1 lb tray",
+       "p": 5.27
+      },
+      {
+       "n": "Marketside Atlantic salmon fillets, skin-on, 0.7 to 1.25 lb",
+       "p": 8.3
+      },
+      {
+       "n": "Great Value frozen raw peeled shrimp, 12 oz bag",
+       "p": 6.76
+      },
+      {
+       "n": "Al Fresco sweet apple chicken sausage, 11 oz, 4 count",
+       "p": 5.34
+      }
+     ]
+    },
+    {
+     "section": "Produce",
+     "items": [
+      {
+       "n": "Broccoli crown, 1 each (priced by weight)",
+       "p": 1.83
+      },
+      {
+       "n": "Romaine lettuce hearts, 3 count",
+       "p": 3.63
+      },
+      {
+       "n": "Marketside fresh green beans, 12 oz",
+       "p": 2.58
+      },
+      {
+       "n": "Sweet potato, 1 each",
+       "p": 0.95
+      },
+      {
+       "n": "Petite potatoes, 1.5 lb bag",
+       "p": 4.12
+      },
+      {
+       "n": "Great Value stir fry vegetables, 20 oz bag (frozen)",
+       "p": 2.84
+      },
+      {
+       "n": "Bell pepper, 1 each",
+       "p": 1.38
+      },
+      {
+       "n": "Zucchini, 1 each",
+       "p": 0.76
+      },
+      {
+       "n": "Tomatoes on the vine, bag",
+       "p": 2.97
+      },
+      {
+       "n": "Yellow onion, 1 each",
+       "p": 0.81
+      },
+      {
+       "n": "Lemon, 1 each",
+       "p": 0.68
+      },
+      {
+       "n": "Garlic bulb, 1 each",
+       "p": 0.72
+      }
+     ]
+    },
+    {
+     "section": "Pantry (lasts many weeks)",
+     "items": [
+      {
+       "n": "Great Value long grain rice, 16 oz",
+       "p": 0.96
+      },
+      {
+       "n": "Great Value organic white quinoa, 16 oz",
+       "p": 3.44
+      },
+      {
+       "n": "Great Value black beans, 15 oz can",
+       "p": 0.92
+      },
+      {
+       "n": "Great Value dark red kidney beans, 15.5 oz can",
+       "p": 0.92
+      },
+      {
+       "n": "Hunt's crushed tomatoes, 28 oz can",
+       "p": 2.27
+      },
+      {
+       "n": "Great Value reduced sodium chicken broth, 32 oz carton",
+       "p": 1.54
+      },
+      {
+       "n": "Great Value thick and chunky salsa, 16 oz jar",
+       "p": 1.97
+      },
+      {
+       "n": "Great Value taco seasoning mix, 1 oz packet",
+       "p": 0.5
+      },
+      {
+       "n": "Great Value chili powder, 3 oz",
+       "p": 1.0
+      },
+      {
+       "n": "Great Value paprika, 2.5 oz",
+       "p": 1.0
+      },
+      {
+       "n": "Great Value less sodium soy sauce, 15 fl oz",
+       "p": 1.73
+      },
+      {
+       "n": "Imperial Dragon sesame oil, 5 fl oz",
+       "p": 3.32
+      },
+      {
+       "n": "Great Value extra virgin olive oil, 17 fl oz",
+       "p": 6.12
+      }
+     ]
+    },
+    {
+     "section": "Dairy",
+     "items": [
+      {
+       "n": "Great Value plain nonfat Greek yogurt, 32 oz tub",
+       "p": 3.28
+      }
+     ]
     }
    ]
   },
   {
-   "section": "Produce",
-   "items": [
+   "name": "Week 2",
+   "days": [
     {
-     "n": "Broccoli crown, 1 each (priced by weight)",
-     "p": 1.83
+     "key": "mon",
+     "day": "Monday",
+     "title": "Chicken Fajita Bowls",
+     "time": "30 min",
+     "cal": 410,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "chicken"
+      },
+      {
+       "n": "bell pepper",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "bellpepper"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "rice"
+      },
+      {
+       "n": "salsa",
+       "a": 2,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "salsa"
+      },
+      {
+       "n": "chili powder",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "chili"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      }
+     ],
+     "steps": [
+      "Slice the chicken, pepper and onion into strips. Start the rice.",
+      "Toss the chicken with the chili powder and a pinch of salt.",
+      "Heat the oil in a pan. Cook the chicken 6 to 7 minutes, until it reaches 165. Move it to a plate.",
+      "Cook the pepper and onion in the same pan for 5 minutes. Serve over the rice with the chicken and salsa."
+     ]
     },
     {
-     "n": "Romaine lettuce hearts, 3 count",
-     "p": 3.63
+     "key": "tue",
+     "day": "Tuesday",
+     "title": "Garlic Shrimp with Zucchini Noodles",
+     "time": "20 min",
+     "cal": 280,
+     "ingredients": [
+      {
+       "n": "peeled shrimp",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "shrimp"
+      },
+      {
+       "n": "zucchini",
+       "a": 1.5,
+       "u": "",
+       "c": "Produce",
+       "k": "zucchini"
+      },
+      {
+       "n": "garlic clove",
+       "a": 2,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "lemon",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "lemon"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      },
+      {
+       "n": "paprika",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "paprika"
+      }
+     ],
+     "steps": [
+      "Cut the zucchini into thin noodle strips. Mince the garlic.",
+      "Heat the oil, cook the garlic 30 seconds, then add the shrimp and paprika. Cook 2 to 3 minutes a side, until pink.",
+      "Add the zucchini and cook 2 minutes, just until it softens.",
+      "Squeeze the lemon over it and serve."
+     ]
     },
     {
-     "n": "Marketside fresh green beans, 12 oz",
-     "p": 2.58
+     "key": "wed",
+     "day": "Wednesday",
+     "title": "Turkey and Potato Skillet",
+     "time": "30 min",
+     "cal": 420,
+     "ingredients": [
+      {
+       "n": "lean ground turkey",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "turkey"
+      },
+      {
+       "n": "petite potatoes",
+       "a": 5,
+       "u": "oz",
+       "c": "Produce",
+       "k": "potatoes"
+      },
+      {
+       "n": "bell pepper",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "bellpepper"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      },
+      {
+       "n": "paprika",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "paprika"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      }
+     ],
+     "steps": [
+      "Dice the potatoes small. Dice the pepper and onion.",
+      "Heat the oil and cook the potatoes with a pinch of salt for 10 minutes, stirring now and then.",
+      "Add the turkey, pepper, onion and paprika. Cook 8 to 10 minutes, until the turkey is cooked through and the potatoes are soft."
+     ]
     },
     {
-     "n": "Sweet potato, 1 each",
-     "p": 0.95
+     "key": "thu",
+     "day": "Thursday",
+     "title": "Baked Cod with Roasted Asparagus",
+     "time": "25 min",
+     "cal": 300,
+     "ingredients": [
+      {
+       "n": "cod fillet",
+       "a": 6,
+       "u": "oz",
+       "c": "Meat",
+       "k": "cod"
+      },
+      {
+       "n": "asparagus",
+       "a": 6,
+       "u": "oz",
+       "c": "Produce",
+       "k": "asparagus"
+      },
+      {
+       "n": "lemon",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "lemon"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      },
+      {
+       "n": "paprika",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "paprika"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 425. Thaw the cod if it is frozen.",
+      "Put the cod and asparagus on a sheet pan. Toss with the oil, minced garlic, paprika, salt and pepper.",
+      "Bake 12 to 15 minutes, until the cod flakes with a fork. Squeeze the lemon over it."
+     ]
     },
     {
-     "n": "Petite potatoes, 1.5 lb bag",
-     "p": 4.12
+     "key": "fri",
+     "day": "Friday",
+     "title": "Chicken Sausage Penne with Zucchini",
+     "time": "25 min",
+     "cal": 450,
+     "ingredients": [
+      {
+       "n": "chicken sausage link",
+       "a": 1,
+       "u": "",
+       "c": "Meat",
+       "k": "sausage"
+      },
+      {
+       "n": "whole wheat penne, dry",
+       "a": 2,
+       "u": "oz",
+       "c": "Pantry",
+       "k": "pasta"
+      },
+      {
+       "n": "zucchini",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "zucchini"
+      },
+      {
+       "n": "crushed tomatoes",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "crushed"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      }
+     ],
+     "steps": [
+      "Boil the pasta until just tender. Slice the sausage and zucchini.",
+      "Heat the oil, brown the sausage 3 minutes, then add the zucchini and garlic for 3 minutes.",
+      "Add the crushed tomatoes and simmer 5 minutes. Stir in the pasta."
+     ]
     },
     {
-     "n": "Great Value stir fry vegetables, 20 oz bag (frozen)",
-     "p": 2.84
+     "key": "sat",
+     "day": "Saturday",
+     "title": "Chicken and Black Bean Soup",
+     "time": "35 min",
+     "cal": 380,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 4,
+       "u": "oz",
+       "c": "Meat",
+       "k": "chicken"
+      },
+      {
+       "n": "black beans, drained",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "blackbeans"
+      },
+      {
+       "n": "chicken broth",
+       "a": 1.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "broth"
+      },
+      {
+       "n": "salsa",
+       "a": 3,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "salsa"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      },
+      {
+       "n": "chili powder",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "chili"
+      }
+     ],
+     "steps": [
+      "Dice the onion and cut the chicken into small pieces.",
+      "Simmer the broth, onion, chicken and chili powder 15 minutes, until the chicken reaches 165.",
+      "Add the beans and salsa and simmer 5 more minutes."
+     ]
     },
     {
-     "n": "Bell pepper, 1 each",
-     "p": 1.38
+     "key": "sun",
+     "day": "Sunday",
+     "title": "Veggie Egg Fried Rice",
+     "time": "20 min",
+     "cal": 420,
+     "ingredients": [
+      {
+       "n": "large eggs",
+       "a": 2,
+       "u": "",
+       "c": "Dairy",
+       "k": "eggs"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.75,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "rice"
+      },
+      {
+       "n": "stir fry vegetables",
+       "a": 1,
+       "u": "cup",
+       "c": "Produce",
+       "k": "stirfry"
+      },
+      {
+       "n": "low sodium soy sauce",
+       "a": 1,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "soy"
+      },
+      {
+       "n": "sesame oil",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "sesame"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      }
+     ],
+     "steps": [
+      "Mince the garlic. Scramble the eggs in a hot pan and move them to a plate.",
+      "Cook the garlic and vegetables 4 to 5 minutes, until hot.",
+      "Add the rice and soy sauce and stir for 3 minutes. Fold the eggs back in and finish with the sesame oil."
+     ]
+    }
+   ],
+   "shop": [
+    {
+     "section": "Meat and fish",
+     "items": [
+      {
+       "n": "Perdue fresh boneless skinless chicken breast, 0.7 to 2.9 lb tray",
+       "p": 7.74
+      },
+      {
+       "n": "Great Value frozen raw peeled shrimp, 12 oz bag",
+       "p": 6.76
+      },
+      {
+       "n": "Marketside fresh ground turkey 93/7, 1 lb tray",
+       "p": 5.27
+      },
+      {
+       "n": "Frozen cod fillets, 12 oz bag (price estimated)",
+       "p": 7.5
+      },
+      {
+       "n": "Al Fresco sweet apple chicken sausage, 11 oz, 4 count",
+       "p": 5.34
+      }
+     ]
     },
     {
-     "n": "Zucchini, 1 each",
-     "p": 0.76
+     "section": "Produce",
+     "items": [
+      {
+       "n": "Bell pepper, 1 each",
+       "p": 1.38
+      },
+      {
+       "n": "Yellow onion, 1 each",
+       "p": 0.81
+      },
+      {
+       "n": "Zucchini, 1 each",
+       "p": 0.76,
+       "q": 2
+      },
+      {
+       "n": "Garlic bulb, 1 each",
+       "p": 0.72
+      },
+      {
+       "n": "Lemon, 1 each",
+       "p": 0.68
+      },
+      {
+       "n": "Petite potatoes, 1.5 lb bag",
+       "p": 4.12
+      },
+      {
+       "n": "Fresh asparagus, 1 bunch (about 1 lb) (price estimated)",
+       "p": 3.48
+      },
+      {
+       "n": "Great Value stir fry vegetables, 20 oz bag (frozen)",
+       "p": 2.84
+      }
+     ]
     },
     {
-     "n": "Tomatoes on the vine, bag",
-     "p": 2.97
+     "section": "Dairy and eggs",
+     "items": [
+      {
+       "n": "Large eggs, 12 count (price estimated)",
+       "p": 3.5
+      }
+     ]
     },
     {
-     "n": "Yellow onion, 1 each",
-     "p": 0.81
-    },
-    {
-     "n": "Lemon, 1 each",
-     "p": 0.68
-    },
-    {
-     "n": "Garlic bulb, 1 each",
-     "p": 0.72
+     "section": "Pantry (lasts many weeks)",
+     "items": [
+      {
+       "n": "Great Value long grain rice, 16 oz",
+       "p": 0.96
+      },
+      {
+       "n": "Great Value thick and chunky salsa, 16 oz jar",
+       "p": 1.97
+      },
+      {
+       "n": "Great Value chili powder, 3 oz",
+       "p": 1.0
+      },
+      {
+       "n": "Great Value extra virgin olive oil, 17 fl oz",
+       "p": 6.12
+      },
+      {
+       "n": "Great Value paprika, 2.5 oz",
+       "p": 1.0
+      },
+      {
+       "n": "Whole wheat penne, 16 oz box (price estimated)",
+       "p": 1.48
+      },
+      {
+       "n": "Hunt's crushed tomatoes, 28 oz can",
+       "p": 2.27
+      },
+      {
+       "n": "Great Value black beans, 15 oz can",
+       "p": 0.92
+      },
+      {
+       "n": "Great Value reduced sodium chicken broth, 32 oz carton",
+       "p": 1.54
+      },
+      {
+       "n": "Great Value less sodium soy sauce, 15 fl oz",
+       "p": 1.73
+      },
+      {
+       "n": "Imperial Dragon sesame oil, 5 fl oz",
+       "p": 3.32
+      }
+     ]
     }
    ]
   },
   {
-   "section": "Pantry (lasts many weeks)",
-   "items": [
+   "name": "Week 3",
+   "days": [
     {
-     "n": "Great Value long grain rice, 16 oz",
-     "p": 0.96
+     "key": "mon",
+     "day": "Monday",
+     "title": "Lemon Herb Salmon with Green Beans and Rice",
+     "time": "25 min",
+     "cal": 460,
+     "ingredients": [
+      {
+       "n": "salmon fillet",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "salmon"
+      },
+      {
+       "n": "green beans",
+       "a": 4,
+       "u": "oz",
+       "c": "Produce",
+       "k": "greenbeans"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "rice"
+      },
+      {
+       "n": "lemon",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "lemon"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 400. Start the rice.",
+      "Put the salmon and green beans on a sheet pan. Toss with the oil, minced garlic, salt and pepper.",
+      "Bake 12 to 14 minutes, until the salmon flakes. Squeeze the lemon over it and serve with the rice."
+     ]
     },
     {
-     "n": "Great Value organic white quinoa, 16 oz",
-     "p": 3.44
+     "key": "tue",
+     "day": "Tuesday",
+     "title": "Turkey Burger Lettuce Wraps with Sweet Potato Wedges",
+     "time": "35 min",
+     "cal": 430,
+     "ingredients": [
+      {
+       "n": "lean ground turkey",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "turkey"
+      },
+      {
+       "n": "romaine, chopped",
+       "a": 2,
+       "u": "cups",
+       "c": "Produce",
+       "k": "romaine"
+      },
+      {
+       "n": "sweet potato",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "sweetpotato"
+      },
+      {
+       "n": "tomato",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "tomato"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      },
+      {
+       "n": "paprika",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "paprika"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 425. Cut the sweet potato into wedges, toss with half the oil and bake 25 minutes.",
+      "Mix the turkey with the paprika, salt and pepper. Shape it into a patty.",
+      "Cook the patty in the rest of the oil, about 5 minutes a side, until it reaches 165.",
+      "Wrap it in the romaine with sliced tomato and onion. Serve with the wedges."
+     ]
     },
     {
-     "n": "Great Value black beans, 15 oz can",
-     "p": 0.92
+     "key": "wed",
+     "day": "Wednesday",
+     "title": "Chicken and Broccoli over Quinoa",
+     "time": "25 min",
+     "cal": 420,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "chicken"
+      },
+      {
+       "n": "broccoli florets",
+       "a": 1.5,
+       "u": "cups",
+       "c": "Produce",
+       "k": "broccoli"
+      },
+      {
+       "n": "cooked quinoa",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "quinoa"
+      },
+      {
+       "n": "low sodium soy sauce",
+       "a": 1,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "soy"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "sesame oil",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "sesame"
+      }
+     ],
+     "steps": [
+      "Start the quinoa. Cut the chicken into bite size pieces.",
+      "Cook the chicken in a hot pan 6 minutes, until it reaches 165.",
+      "Add the broccoli, minced garlic and a splash of water. Cover 3 minutes.",
+      "Stir in the soy sauce and sesame oil. Serve over the quinoa."
+     ]
     },
     {
-     "n": "Great Value dark red kidney beans, 15.5 oz can",
-     "p": 0.92
+     "key": "thu",
+     "day": "Thursday",
+     "title": "Shrimp Taco Bowls",
+     "time": "20 min",
+     "cal": 400,
+     "ingredients": [
+      {
+       "n": "peeled shrimp",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "shrimp"
+      },
+      {
+       "n": "black beans, drained",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "blackbeans"
+      },
+      {
+       "n": "romaine, chopped",
+       "a": 1.5,
+       "u": "cups",
+       "c": "Produce",
+       "k": "romaine"
+      },
+      {
+       "n": "tomato",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "tomato"
+      },
+      {
+       "n": "salsa",
+       "a": 2,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "salsa"
+      },
+      {
+       "n": "taco seasoning",
+       "a": 0.5,
+       "u": "packet",
+       "c": "Pantry",
+       "k": "taco"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "rice"
+      }
+     ],
+     "steps": [
+      "Start the rice. Chop the romaine and tomato.",
+      "Toss the shrimp with the taco seasoning. Cook in a hot pan 2 to 3 minutes a side, until pink.",
+      "Build the bowl with rice, beans, romaine, tomato and shrimp. Top with salsa."
+     ]
     },
     {
-     "n": "Hunt's crushed tomatoes, 28 oz can",
-     "p": 2.27
+     "key": "fri",
+     "day": "Friday",
+     "title": "Turkey Stuffed Bell Peppers",
+     "time": "40 min",
+     "cal": 400,
+     "ingredients": [
+      {
+       "n": "lean ground turkey",
+       "a": 4,
+       "u": "oz",
+       "c": "Meat",
+       "k": "turkey"
+      },
+      {
+       "n": "bell pepper",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "bellpepper"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "rice"
+      },
+      {
+       "n": "crushed tomatoes",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "crushed"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "chili powder",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "chili"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 375. Cut the pepper in half and remove the seeds.",
+      "Brown the turkey with the diced onion, garlic and chili powder. Stir in the rice and half the tomatoes.",
+      "Fill the pepper halves, pour the rest of the tomatoes over, cover with foil and bake 30 minutes."
+     ]
     },
     {
-     "n": "Great Value reduced sodium chicken broth, 32 oz carton",
-     "p": 1.54
+     "key": "sat",
+     "day": "Saturday",
+     "title": "Chicken Sausage and Potato Skillet with Green Beans",
+     "time": "30 min",
+     "cal": 440,
+     "ingredients": [
+      {
+       "n": "chicken sausage link",
+       "a": 1,
+       "u": "",
+       "c": "Meat",
+       "k": "sausage"
+      },
+      {
+       "n": "petite potatoes",
+       "a": 5,
+       "u": "oz",
+       "c": "Produce",
+       "k": "potatoes"
+      },
+      {
+       "n": "green beans",
+       "a": 4,
+       "u": "oz",
+       "c": "Produce",
+       "k": "greenbeans"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      },
+      {
+       "n": "paprika",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "paprika"
+      }
+     ],
+     "steps": [
+      "Dice the potatoes small and slice the sausage and onion.",
+      "Cook the potatoes in the oil with a pinch of salt for 10 minutes.",
+      "Add the sausage, onion, green beans and paprika. Cook 8 more minutes, until the potatoes are soft."
+     ]
     },
     {
-     "n": "Great Value thick and chunky salsa, 16 oz jar",
-     "p": 1.97
+     "key": "sun",
+     "day": "Sunday",
+     "title": "Sheet Pan Chicken and Sweet Potatoes",
+     "time": "40 min",
+     "cal": 430,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "chicken"
+      },
+      {
+       "n": "sweet potato",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "sweetpotato"
+      },
+      {
+       "n": "broccoli florets",
+       "a": 1,
+       "u": "cup",
+       "c": "Produce",
+       "k": "broccoli"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      },
+      {
+       "n": "paprika",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "paprika"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 425. Cube the sweet potato and give it a 10 minute head start on a sheet pan.",
+      "Toss the chicken and broccoli with the oil, paprika, minced garlic, salt and pepper. Add to the pan.",
+      "Bake 20 more minutes, until the chicken reaches 165."
+     ]
+    }
+   ],
+   "shop": [
+    {
+     "section": "Meat and fish",
+     "items": [
+      {
+       "n": "Marketside Atlantic salmon fillets, skin-on, 0.7 to 1.25 lb",
+       "p": 8.3
+      },
+      {
+       "n": "Marketside fresh ground turkey 93/7, 1 lb tray",
+       "p": 5.27
+      },
+      {
+       "n": "Perdue fresh boneless skinless chicken breast, 0.7 to 2.9 lb tray",
+       "p": 7.74
+      },
+      {
+       "n": "Great Value frozen raw peeled shrimp, 12 oz bag",
+       "p": 6.76
+      },
+      {
+       "n": "Al Fresco sweet apple chicken sausage, 11 oz, 4 count",
+       "p": 5.34
+      }
+     ]
     },
     {
-     "n": "Great Value taco seasoning mix, 1 oz packet",
-     "p": 0.5
+     "section": "Produce",
+     "items": [
+      {
+       "n": "Marketside fresh green beans, 12 oz",
+       "p": 2.58
+      },
+      {
+       "n": "Lemon, 1 each",
+       "p": 0.68
+      },
+      {
+       "n": "Garlic bulb, 1 each",
+       "p": 0.72
+      },
+      {
+       "n": "Romaine lettuce hearts, 3 count",
+       "p": 3.63
+      },
+      {
+       "n": "Sweet potato, 1 each",
+       "p": 0.95
+      },
+      {
+       "n": "Tomatoes on the vine, bag",
+       "p": 2.97
+      },
+      {
+       "n": "Yellow onion, 1 each",
+       "p": 0.81
+      },
+      {
+       "n": "Broccoli crown, 1 each (priced by weight)",
+       "p": 1.83
+      },
+      {
+       "n": "Bell pepper, 1 each",
+       "p": 1.38
+      },
+      {
+       "n": "Petite potatoes, 1.5 lb bag",
+       "p": 4.12
+      }
+     ]
     },
     {
-     "n": "Great Value chili powder, 3 oz",
-     "p": 1.0
-    },
-    {
-     "n": "Great Value paprika, 2.5 oz",
-     "p": 1.0
-    },
-    {
-     "n": "Great Value less sodium soy sauce, 15 fl oz",
-     "p": 1.73
-    },
-    {
-     "n": "Imperial Dragon sesame oil, 5 fl oz",
-     "p": 3.32
-    },
-    {
-     "n": "Great Value extra virgin olive oil, 17 fl oz",
-     "p": 6.12
+     "section": "Pantry (lasts many weeks)",
+     "items": [
+      {
+       "n": "Great Value long grain rice, 16 oz",
+       "p": 0.96
+      },
+      {
+       "n": "Great Value extra virgin olive oil, 17 fl oz",
+       "p": 6.12
+      },
+      {
+       "n": "Great Value paprika, 2.5 oz",
+       "p": 1.0
+      },
+      {
+       "n": "Great Value organic white quinoa, 16 oz",
+       "p": 3.44
+      },
+      {
+       "n": "Great Value less sodium soy sauce, 15 fl oz",
+       "p": 1.73
+      },
+      {
+       "n": "Imperial Dragon sesame oil, 5 fl oz",
+       "p": 3.32
+      },
+      {
+       "n": "Great Value black beans, 15 oz can",
+       "p": 0.92
+      },
+      {
+       "n": "Great Value thick and chunky salsa, 16 oz jar",
+       "p": 1.97
+      },
+      {
+       "n": "Great Value taco seasoning mix, 1 oz packet",
+       "p": 0.5
+      },
+      {
+       "n": "Hunt's crushed tomatoes, 28 oz can",
+       "p": 2.27
+      },
+      {
+       "n": "Great Value chili powder, 3 oz",
+       "p": 1.0
+      }
+     ]
     }
    ]
   },
   {
-   "section": "Dairy",
-   "items": [
+   "name": "Week 4",
+   "days": [
     {
-     "n": "Great Value plain nonfat Greek yogurt, 32 oz tub",
-     "p": 3.28
+     "key": "mon",
+     "day": "Monday",
+     "title": "Tomato Garlic Chicken over Quinoa",
+     "time": "30 min",
+     "cal": 410,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "chicken"
+      },
+      {
+       "n": "crushed tomatoes",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "crushed"
+      },
+      {
+       "n": "garlic clove",
+       "a": 2,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "zucchini",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "zucchini"
+      },
+      {
+       "n": "cooked quinoa",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "quinoa"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      }
+     ],
+     "steps": [
+      "Start the quinoa. Slice the chicken and zucchini and mince the garlic.",
+      "Cook the chicken in the oil 6 minutes, until it reaches 165. Add the garlic for 30 seconds.",
+      "Add the tomatoes and zucchini and simmer 8 minutes. Serve over the quinoa."
+     ]
+    },
+    {
+     "key": "tue",
+     "day": "Tuesday",
+     "title": "Turkey Chili Stuffed Sweet Potato",
+     "time": "40 min",
+     "cal": 440,
+     "ingredients": [
+      {
+       "n": "lean ground turkey",
+       "a": 4,
+       "u": "oz",
+       "c": "Meat",
+       "k": "turkey"
+      },
+      {
+       "n": "kidney beans, drained",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "kidney"
+      },
+      {
+       "n": "crushed tomatoes",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "crushed"
+      },
+      {
+       "n": "sweet potato",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "sweetpotato"
+      },
+      {
+       "n": "chili powder",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "chili"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 425. Poke the sweet potato and bake it 35 to 40 minutes.",
+      "Brown the turkey with the diced onion and chili powder. Add the beans and tomatoes and simmer 15 minutes.",
+      "Split the sweet potato and spoon the chili over it."
+     ]
+    },
+    {
+     "key": "wed",
+     "day": "Wednesday",
+     "title": "Garlic Shrimp Stir Fry over Rice",
+     "time": "20 min",
+     "cal": 400,
+     "ingredients": [
+      {
+       "n": "peeled shrimp",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "shrimp"
+      },
+      {
+       "n": "stir fry vegetables",
+       "a": 1.5,
+       "u": "cups",
+       "c": "Produce",
+       "k": "stirfry"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "rice"
+      },
+      {
+       "n": "low sodium soy sauce",
+       "a": 1,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "soy"
+      },
+      {
+       "n": "sesame oil",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "sesame"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      }
+     ],
+     "steps": [
+      "Start the rice. Mince the garlic.",
+      "Cook the shrimp and garlic in a hot pan 2 to 3 minutes a side. Move to a plate.",
+      "Cook the vegetables 4 to 5 minutes. Add the shrimp back with the soy sauce and sesame oil. Serve over the rice."
+     ]
+    },
+    {
+     "key": "thu",
+     "day": "Thursday",
+     "title": "Salmon Rice Bowl with Broccoli",
+     "time": "25 min",
+     "cal": 470,
+     "ingredients": [
+      {
+       "n": "salmon fillet",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "salmon"
+      },
+      {
+       "n": "broccoli florets",
+       "a": 1.5,
+       "u": "cups",
+       "c": "Produce",
+       "k": "broccoli"
+      },
+      {
+       "n": "cooked rice",
+       "a": 0.5,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "rice"
+      },
+      {
+       "n": "low sodium soy sauce",
+       "a": 1,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "soy"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "sesame oil",
+       "a": 0.5,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "sesame"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 400. Start the rice.",
+      "Put the salmon and broccoli on a sheet pan. Brush the salmon with soy sauce and minced garlic.",
+      "Bake 12 to 14 minutes. Serve over the rice and drizzle with the sesame oil."
+     ]
+    },
+    {
+     "key": "fri",
+     "day": "Friday",
+     "title": "Chicken Taco Salad",
+     "time": "20 min",
+     "cal": 380,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "chicken"
+      },
+      {
+       "n": "romaine, chopped",
+       "a": 2,
+       "u": "cups",
+       "c": "Produce",
+       "k": "romaine"
+      },
+      {
+       "n": "black beans, drained",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "blackbeans"
+      },
+      {
+       "n": "tomato",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "tomato"
+      },
+      {
+       "n": "salsa",
+       "a": 2,
+       "u": "tbsp",
+       "c": "Pantry",
+       "k": "salsa"
+      },
+      {
+       "n": "plain Greek yogurt",
+       "a": 2,
+       "u": "tbsp",
+       "c": "Dairy",
+       "k": "yogurt"
+      },
+      {
+       "n": "taco seasoning",
+       "a": 0.5,
+       "u": "packet",
+       "c": "Pantry",
+       "k": "taco"
+      }
+     ],
+     "steps": [
+      "Slice the chicken and toss it with the taco seasoning.",
+      "Cook in a hot pan 6 minutes, until it reaches 165.",
+      "Pile the romaine, beans and tomato in a bowl. Top with the chicken, salsa and a spoon of yogurt."
+     ]
+    },
+    {
+     "key": "sat",
+     "day": "Saturday",
+     "title": "Sausage and Veggie Soup",
+     "time": "30 min",
+     "cal": 360,
+     "ingredients": [
+      {
+       "n": "chicken sausage link",
+       "a": 1,
+       "u": "",
+       "c": "Meat",
+       "k": "sausage"
+      },
+      {
+       "n": "chicken broth",
+       "a": 1.5,
+       "u": "cups",
+       "c": "Pantry",
+       "k": "broth"
+      },
+      {
+       "n": "zucchini",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "zucchini"
+      },
+      {
+       "n": "kidney beans, drained",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "kidney"
+      },
+      {
+       "n": "crushed tomatoes",
+       "a": 0.25,
+       "u": "cup",
+       "c": "Pantry",
+       "k": "crushed"
+      },
+      {
+       "n": "onion",
+       "a": 0.25,
+       "u": "",
+       "c": "Produce",
+       "k": "onion"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      }
+     ],
+     "steps": [
+      "Slice the sausage and zucchini. Dice the onion and mince the garlic.",
+      "Brown the sausage and onion 4 minutes. Add the garlic, broth, tomatoes and beans.",
+      "Simmer 15 minutes, adding the zucchini for the last 5."
+     ]
+    },
+    {
+     "key": "sun",
+     "day": "Sunday",
+     "title": "Baked Chicken with Potatoes and Green Beans",
+     "time": "40 min",
+     "cal": 440,
+     "ingredients": [
+      {
+       "n": "chicken breast",
+       "a": 5,
+       "u": "oz",
+       "c": "Meat",
+       "k": "chicken"
+      },
+      {
+       "n": "petite potatoes",
+       "a": 5,
+       "u": "oz",
+       "c": "Produce",
+       "k": "potatoes"
+      },
+      {
+       "n": "green beans",
+       "a": 4,
+       "u": "oz",
+       "c": "Produce",
+       "k": "greenbeans"
+      },
+      {
+       "n": "lemon",
+       "a": 0.5,
+       "u": "",
+       "c": "Produce",
+       "k": "lemon"
+      },
+      {
+       "n": "garlic clove",
+       "a": 1,
+       "u": "",
+       "c": "Produce",
+       "k": "garlic"
+      },
+      {
+       "n": "olive oil",
+       "a": 1,
+       "u": "tsp",
+       "c": "Pantry",
+       "k": "oil"
+      }
+     ],
+     "steps": [
+      "Heat the oven to 425. Halve the potatoes and give them 10 minutes on a sheet pan with half the oil.",
+      "Add the chicken and green beans with the rest of the oil, minced garlic, salt and pepper.",
+      "Bake 20 more minutes, until the chicken reaches 165. Squeeze the lemon over it."
+     ]
+    }
+   ],
+   "shop": [
+    {
+     "section": "Meat and fish",
+     "items": [
+      {
+       "n": "Perdue fresh boneless skinless chicken breast, 0.7 to 2.9 lb tray",
+       "p": 7.74
+      },
+      {
+       "n": "Marketside fresh ground turkey 93/7, 1 lb tray",
+       "p": 5.27
+      },
+      {
+       "n": "Great Value frozen raw peeled shrimp, 12 oz bag",
+       "p": 6.76
+      },
+      {
+       "n": "Marketside Atlantic salmon fillets, skin-on, 0.7 to 1.25 lb",
+       "p": 8.3
+      },
+      {
+       "n": "Al Fresco sweet apple chicken sausage, 11 oz, 4 count",
+       "p": 5.34
+      }
+     ]
+    },
+    {
+     "section": "Produce",
+     "items": [
+      {
+       "n": "Garlic bulb, 1 each",
+       "p": 0.72
+      },
+      {
+       "n": "Zucchini, 1 each",
+       "p": 0.76
+      },
+      {
+       "n": "Sweet potato, 1 each",
+       "p": 0.95
+      },
+      {
+       "n": "Yellow onion, 1 each",
+       "p": 0.81
+      },
+      {
+       "n": "Great Value stir fry vegetables, 20 oz bag (frozen)",
+       "p": 2.84
+      },
+      {
+       "n": "Broccoli crown, 1 each (priced by weight)",
+       "p": 1.83
+      },
+      {
+       "n": "Romaine lettuce hearts, 3 count",
+       "p": 3.63
+      },
+      {
+       "n": "Tomatoes on the vine, bag",
+       "p": 2.97
+      },
+      {
+       "n": "Petite potatoes, 1.5 lb bag",
+       "p": 4.12
+      },
+      {
+       "n": "Marketside fresh green beans, 12 oz",
+       "p": 2.58
+      },
+      {
+       "n": "Lemon, 1 each",
+       "p": 0.68
+      }
+     ]
+    },
+    {
+     "section": "Dairy and eggs",
+     "items": [
+      {
+       "n": "Great Value plain nonfat Greek yogurt, 32 oz tub",
+       "p": 3.28
+      }
+     ]
+    },
+    {
+     "section": "Pantry (lasts many weeks)",
+     "items": [
+      {
+       "n": "Hunt's crushed tomatoes, 28 oz can",
+       "p": 2.27
+      },
+      {
+       "n": "Great Value organic white quinoa, 16 oz",
+       "p": 3.44
+      },
+      {
+       "n": "Great Value extra virgin olive oil, 17 fl oz",
+       "p": 6.12
+      },
+      {
+       "n": "Great Value dark red kidney beans, 15.5 oz can",
+       "p": 0.92
+      },
+      {
+       "n": "Great Value chili powder, 3 oz",
+       "p": 1.0
+      },
+      {
+       "n": "Great Value long grain rice, 16 oz",
+       "p": 0.96
+      },
+      {
+       "n": "Great Value less sodium soy sauce, 15 fl oz",
+       "p": 1.73
+      },
+      {
+       "n": "Imperial Dragon sesame oil, 5 fl oz",
+       "p": 3.32
+      },
+      {
+       "n": "Great Value black beans, 15 oz can",
+       "p": 0.92
+      },
+      {
+       "n": "Great Value thick and chunky salsa, 16 oz jar",
+       "p": 1.97
+      },
+      {
+       "n": "Great Value taco seasoning mix, 1 oz packet",
+       "p": 0.5
+      },
+      {
+       "n": "Great Value reduced sodium chicken broth, 32 oz carton",
+       "p": 1.54
+      }
+     ]
     }
    ]
   }
